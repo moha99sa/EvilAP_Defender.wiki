@@ -26,5 +26,5 @@ The tool also provides several options which allow you to add/remove SSIDs into/
 ### Normal Mode:
 This is the mode in which the tool starts to discover Evil APs and notify the administrator whenever one is discovered. This mode can be invoked by “-N” switch.
 
-## Feedback:
+### Feedback:
 Feedback is always welcomed on the tool git or through my email: moha99sa at yahoo dot com.
