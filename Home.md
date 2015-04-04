@@ -18,6 +18,7 @@ Finally, you need to change into Normal Mode or re-run the tool in this mode in 
   * Your wireless card must be supported by Aircrack-ng. Check the following URL: http://www.aircrack-ng.org/doku.php?id=compatibility_drivers#which_is_the_best_card_to_buy
   * MySQL
   * Python
+  * Python libraries: MySQLdb, Scapy, Netaddr, and CSV
 
 ### Learning Mode:
 This Mode can be invoked with the “-L” switch. When running the tool in this mode the tool will start by scanning for the available wireless networks. Then it lists all the found wireless networks with whitelisted APs colored with green. It also lists the whitelist APs and OUIs (tagged parameters). 
