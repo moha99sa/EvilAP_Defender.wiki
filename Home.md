@@ -4,7 +4,7 @@ By configuring the tool you can get notifications sent to your email whenever an
 Additionally you can configure the tool to perform DoS on on the legitimate wireless users to prevent them from connecting to the discovered evil AP in order to give the administrator more time to react.
 However, notice that the DoS will only be performed for evil APs which have the same SSID but different BSSID (AP’s MAC address) or running on a different channel. This to avoid DoS your legitimate network.
 
-The tool is able to discover evil APs using one of the following characteristics:
+The tool is able to discover Evil APs using one of the following characteristics:
   * Evil AP with a different BSSID address
   * Evil AP with the same BSSID as the legitimate AP but a different attribute (including: channel, cipher, privacy protocol, and authentication)
   * Evil AP with the same BSSID and attributes as the legitimate AP but different tagged parameter - mainly different OUI (tagged parameters are additional values sent along with the beacon frame. Currently no software based AP gives the ability to change these values. Generally software based APs are so poor in this area). 
