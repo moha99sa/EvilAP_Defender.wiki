@@ -1,8 +1,9 @@
 EvilAP_Defender is an application that helps wireless network administrator to discover and prevent Evil Access Points (AP) from attacking wireless users.
+
 The application can be run in regular intervals to protect your wireless network from Evil Twin like attacks. 
 By configuring the tool you can get notifications sent to your email whenever an evil access point is discovered.
-Additionally you can configure the tool to perform DoS on on the legitimate wireless users to prevent them from connecting to the discovered evil AP in order to give the administrator more time to react.
-However, notice that the DoS will only be performed for evil APs which have the same SSID but different BSSID (AP’s MAC address) or running on a different channel. This to avoid DoS your legitimate network.
+Additionally you can configure the tool to perform DoS on the legitimate wireless users to prevent them from connecting to the discovered evil AP in order to give the administrator more time to react.
+However, notice that the DoS will only be performed for evil APs which have the same SSID but different BSSID (AP’s MAC address) or running on a different channel. This is to avoid DoS your legitimate network.
 
 The tool is able to discover Evil APs using one of the following characteristics:
   * Evil AP with a different BSSID address
